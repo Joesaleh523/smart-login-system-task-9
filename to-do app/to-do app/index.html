@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ^ fontawesome => css file -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- ^ bootstrap => css file -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- ^ our main css file -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>To-Do App</title>
+  </head>
+  <body>
+    <div class="added bg-primary" id="toast">
+      Task Added Successfully <i class="fa-regular fa-circle-check"></i>
+    </div>
+    <h1>SIMPLE TO-DO APP</h1>
+    <div class="app container">
+      <header class="gap-5">
+        <input
+          type="text"
+          class="form-control mb-5 flex-grow-1"
+          placeholder="Type Any Task To Do!"
+          id="taskInput"
+        />
+        <button class="btn btn-primary" id="addBtn">ADD</button>
+      </header>
+
+      <div
+        class="todos text-center d-flex flex-column gap-4"
+        id="todosContainer"
+      ></div>
+    </div>
+    <!-- ^ bootstrap => js file -->
+    <script src="./js/bootstrap.bundle.js"></script>
+    <!-- ^ our main js file -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
